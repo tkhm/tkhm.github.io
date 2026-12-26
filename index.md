@@ -11,6 +11,7 @@ layout: default
 - GitHub [tkhm](https://github.com/tkhm)
 - Chrome extension [SLink - Simple copy link](https://chromewebstore.google.com/detail/haepgkhgokmkoajfkgdjahkplpbpiehj?hl=en&authuser=0)
 - Firefox extension [SLink - Simple copy link](https://addons.mozilla.org/en-US/firefox/addon/slink-simple-copy-link/)
+- Smart glasses app [Sidekick - Conversation helper](https://sidekick.tkhm.dev/glass/join) (prototype)
 
 <details>
   <summary>Inactive items...</summary>
